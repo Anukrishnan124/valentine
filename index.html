@@ -45,7 +45,16 @@
 <body>
   <div class="container">
     <h1>Will you be my Valentine? ❤️</h1>
-    <button id="yes" onclick="alert('Yay! ❤️')">Yes</button>
+    <button id="yes" onclick="sendWhatsApp()">Yes</button>
+
+<script>
+  function sendWhatsApp() {
+    const message = "I clicked YES ❤️. Now you owe me a Chochlate!!";
+    const phone = "918157876456"; // your number
+    window.location.href =
+      "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+  }
+</script>
     <button id="no">No</button>
   </div>
 
